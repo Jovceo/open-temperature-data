@@ -1,12 +1,9 @@
 {
-  "lastChecked": "2026-11-18T00:49:52.784Z",
+  "lastChecked": "2026-11-23T14:34:32.771Z",
   "source": "https://ctofconverter.com/data/",
   "result": "updated from site",
   "changedFiles": [
-    "manifest.json",
-    "human-body-temperature.csv",
-    "oven-conversions.csv",
-    "safe-internal-temperatures.csv"
+    "manifest.json"
   ],
   "datasets": [
     {
