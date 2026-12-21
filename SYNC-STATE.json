@@ -1,10 +1,8 @@
 {
-  "lastChecked": "2026-12-14T20:48:07.604Z",
+  "lastChecked": "2026-12-21T11:45:52.141Z",
   "source": "https://ctofconverter.com/data/",
-  "result": "updated from site",
-  "changedFiles": [
-    "manifest.json"
-  ],
+  "result": "in sync",
+  "changedFiles": [],
   "datasets": [
     {
       "id": "human-body-temperature",
